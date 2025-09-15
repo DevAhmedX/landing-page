@@ -1,0 +1,18 @@
+@font-face {
+  font-family: MyFont;
+  src: url(../fonts/SomarRounded/OTF/Standard/SomarRounded-Regular.ttf);
+}
+
+:not(i) {
+  font-family: "MyFont", sans-serif;
+}
+
+.service-card {
+  flex-direction: row-reverse;
+  text-align: right;
+}
+
+.service-card .icon {
+  margin-left: 15px;
+  margin-right: 0;
+}
